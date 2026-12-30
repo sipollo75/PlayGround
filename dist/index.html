@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no" />
+  <title>Jedi Blade — Arena</title>
+  <link rel="stylesheet" crossorigin href="./assets/index-C5U6nw7c.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="hud">
+    <div class="brand"><span>JEDI</span><b>BLADE</b></div>
+    <div class="timer" id="timer">60</div>
+    <div class="bars">
+      <div class="bar left"><div class="name">MAESTRO ARIN</div><div class="meter"><i id="playerHealth"></i></div></div>
+      <div class="vs">VS</div>
+      <div class="bar right"><div class="name">DARTH VEX</div><div class="meter"><i id="enemyHealth"></i></div></div>
+    </div>
+  </div>
+
+  <div id="roundBadge">ROUND 1</div>
+
+  <div id="overlay" class="visible">
+    <div class="panel">
+      <div class="sigil"><div></div></div>
+      <p class="eyebrow">ORDINE JEDI</p>
+      <h1>JEDI <strong>BLADE</strong></h1>
+      <p class="subtitle">Prova la tua abilità nell'antica arte della spada laser</p>
+      <button id="startBtn"><span>INIZIA DUELLO</span><small>ENTRA NELL'ARENA</small></button>
+      <div class="controls">
+        <span><kbd>A</kbd><kbd>D</kbd> Movimento</span>
+        <span><kbd>W</kbd> Salta</span>
+        <span><kbd>J</kbd> Attacco</span>
+        <span><kbd>K</kbd> Parata</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="mobileControls">
+    <div class="dpad">
+      <button id="leftBtn" aria-label="Sinistra">‹</button>
+      <button id="rightBtn" aria-label="Destra">›</button>
+    </div>
+    <div class="actions">
+      <button id="jumpBtn" class="small" aria-label="Salta">↑</button>
+      <button id="blockBtn" class="small" aria-label="Parata">◆</button>
+      <button id="attackBtn" class="attack" aria-label="Attacco">⚔</button>
+    </div>
+  </div>
+
+  <script src="src/game.js"></script>
+</body>
+</html>
